@@ -1,3 +1,6 @@
 [submodule "Cybertel-FieldProject2025-Frontend"]
 	path = Cybertel-FieldProject2025-Frontend
 	url = git@github.com:rotamatth/Cybertel-FieldProject2025-Frontend.git
+[submodule "Cybertel-FieldProject2025-Backend"]
+	path = Cybertel-FieldProject2025-Backend
+	url = git@github.com:rotamatth/Cybertel-FieldProject2025-Backend.git
